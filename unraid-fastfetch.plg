@@ -3,10 +3,10 @@
   <!ENTITY name       "unraid-fastfetch">
   <!ENTITY title      "fastfetch">
   <!ENTITY author     "dtomlinson">
-  <!ENTITY version    "2026.11.09">
-  <!ENTITY upstream   "2.71.0">
-  <!ENTITY package    "unraid-fastfetch-2.71.0-x86_64-2026.11.09">
-  <!ENTITY sha256     "dff2628fe7658525b2a5e30d688c470cb6989d13242b9a3c5bbfc4148e9f9815">
+  <!ENTITY version    "2026.11.30">
+  <!ENTITY upstream   "2.72.0">
+  <!ENTITY package    "unraid-fastfetch-2.72.0-x86_64-2026.11.30">
+  <!ENTITY sha256     "3b02577cc40bf19221f2b303c63c547dea76f5e84c89d68531c876696d894f35">
   <!ENTITY gitURL     "https://github.com/dtomlinson91/&name;">
   <!ENTITY pluginURL  "&gitURL;/raw/main/&name;.plg">
   <!ENTITY packageURL "&gitURL;/releases/download/&version;/&package;.txz">
@@ -15,6 +15,9 @@
 <PLUGIN name="&name;" author="&author;" version="&version;" pluginURL="&pluginURL;" support="&gitURL;" min="6.8.3">
 
 <CHANGES>
+### 2026.11.30
+- fastfetch 2.72.0
+
 ### 2026.11.09
 - fastfetch 2.71.0
 
